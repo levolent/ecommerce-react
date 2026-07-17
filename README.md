@@ -33,3 +33,17 @@
 1. Клонируйте репозиторий:
    ```bash
    git clone https://github.com/levolent/ecommerce-react.git
+   
+2. Перейдите в папку проекта:
+   ```bash
+   cd ecommerce-react
+
+3. Установите зависимости:
+   ```bash
+   npm install
+
+4. Запустите сервер разработки:
+   ```bash
+   npm run dev
+
+ by levolent
